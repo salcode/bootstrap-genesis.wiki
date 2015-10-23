@@ -1,6 +1,6 @@
 ### Step One: Adding the Code
 
-To add a custom logo through the customizer we first start by copying the following snippet and pasting it in your functions.php file. This enables a new customizer image upload control that will let us to change the navbar logo with ease.
+To add a custom logo through the customizer we first start by copying the following snippet and pasting it in your functions.php file ([or download it as a plugin here](https://github.com/bryanwillis/bootstrap-genesis-addons)) This enables a new customizer image upload control that will let us to change the navbar logo with ease.
 
 
 
