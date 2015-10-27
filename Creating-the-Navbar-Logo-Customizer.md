@@ -1,3 +1,35 @@
+Originally, the only way to add a image logo to your themes navbar was to hardcode it in the [nav.php](https://github.com/salcode/bootstrap-genesis/blob/develop/lib/nav.php#L62) file. However, as of version 0.8.0 of Bootstrap Genesis, the filter `bsg_navbar_brand` is added to simplify this process. 
+
+The filter can be used as follows. Simply place the following at the end of your `functions.php` file and modify the `$output` variable with your own image / html.
+
+```php
+add_filter( 'bsg_navbar_brand', 'mytheme_bsg_navbar_brand' );
+function mytheme_bsg_navbar_brand( $output ) {
+    $output = '<a  class="navbar-brand" id="logo" style="padding-top: 5px; padding-bottom: 5px;" title="' .
+        esc_attr( get_bloginfo( 'description' ) ) .
+        '" href="' .
+        esc_url( home_url( '/' ) ) .
+        '">';
+        $output .= '<img style="height: 100%; max-height: 100%; width: auto; margin: 0 auto;" src="http://example.com/logo.png" alt="Bootstrap Genesis">';
+    $output .= '</a>';
+
+    return $output;
+}
+```
+
+
+***
+
+Alternatively, we have the ability to take this filter even further by adding a theme customizer control with an image upload button (see below).
+
+![New Customizer Control](blob:https%3A//drive.google.com/37d45d4b-28ad-498e-a011-968eaf9062a4)
+
+Now we can simply upload our logo to replace the site title text (see below).
+
+![Navbar Brand Logo](blob:https%3A//drive.google.com/38b258b0-3aa7-4692-aca7-83cc4e6ea1e8)
+
+To add this option to your theme follow the steps below.
+
 ### Step One: Adding the Code
 
 To add a custom logo through the customizer we first start by copying the following snippet and pasting it in your functions.php file ([or download it as a plugin here](https://github.com/bryanwillis/bootstrap-genesis-addons)) This enables a new customizer image upload control that will let us to change the navbar logo with ease.
