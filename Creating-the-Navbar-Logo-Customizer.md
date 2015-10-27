@@ -28,7 +28,8 @@ Now we can simply upload our logo to replace the site title text (see below).
 
 <a href="https://cloud.githubusercontent.com/assets/4042621/10752062/d7ca879c-7c53-11e5-8ff0-e83b24a2a966.jpg" target="_blank"><img src="https://cloud.githubusercontent.com/assets/4042621/10752062/d7ca879c-7c53-11e5-8ff0-e83b24a2a966.jpg" alt="screen shot 2015-10-27 at 1 52 01 am"></a>
 
-_To add this option to your theme follow the steps below._
+
+**_To add this option to your theme follow the steps below._**
 
 ### Step One: Adding the Code
 
