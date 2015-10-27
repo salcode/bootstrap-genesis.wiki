@@ -26,7 +26,7 @@ Alternatively, we have the ability to take this filter even further by adding a 
 
 Now we can simply upload our logo to replace the site title text (see below).
 
-<a href="https://cloud.githubusercontent.com/assets/4042621/10752062/d7ca879c-7c53-11e5-8ff0-e83b24a2a966.jpg" target="_blank"><img src="https://cloud.githubusercontent.com/assets/4042621/10752062/d7ca879c-7c53-11e5-8ff0-e83b24a2a966.jpg" alt="screen shot 2015-10-27 at 1 52 01 am" style="max-width:100%;"></a>
+<a href="https://cloud.githubusercontent.com/assets/4042621/10752062/d7ca879c-7c53-11e5-8ff0-e83b24a2a966.jpg" target="_blank"><img class="class="centered" src="https://cloud.githubusercontent.com/assets/4042621/10752062/d7ca879c-7c53-11e5-8ff0-e83b24a2a966.jpg" alt="screen shot 2015-10-27 at 1 52 01 am" style="max-width:100%;"></a>
 
 _To add this option to your theme follow the steps below._
 
