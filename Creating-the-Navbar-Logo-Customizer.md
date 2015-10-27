@@ -124,4 +124,4 @@ Now that we changed our `.navbar-brand` height to 80px, we need to match that he
         line-height: 20px; /* default setting */
     }
 
-To get a better understanding and some live logo demo options [see here](http://codepen.io/candid/details/KwYGwq/).
+To get a better understanding of how to style the logo and navbar as well as some live logo demo options, [see here](http://codepen.io/candid/details/KwYGwq/).
