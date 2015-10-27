@@ -22,7 +22,7 @@ function mytheme_bsg_navbar_brand( $output ) {
 
 Alternatively, we have the ability to take this filter even further by adding a theme customizer control with an image upload button (see below).
 
-<a href="https://cloud.githubusercontent.com/assets/4042621/10752060/d4d1be70-7c53-11e5-9bb5-13a4265d1b64.png" target="_blank"><img width="297" alt="logo customizer" src="https://cloud.githubusercontent.com/assets/4042621/10752060/d4d1be70-7c53-11e5-9bb5-13a4265d1b64.png" style="height: 250px; max-height: 250px; width: auto;"></a>
+<a href="https://cloud.githubusercontent.com/assets/4042621/10752060/d4d1be70-7c53-11e5-9bb5-13a4265d1b64.png" target="_blank"><img width="200" alt="logo customizer" src="https://cloud.githubusercontent.com/assets/4042621/10752060/d4d1be70-7c53-11e5-9bb5-13a4265d1b64.png"></a>
 
 Now we can simply upload our logo to replace the site title text (see below).
 
