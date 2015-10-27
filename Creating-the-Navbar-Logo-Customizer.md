@@ -22,11 +22,11 @@ function mytheme_bsg_navbar_brand( $output ) {
 
 Alternatively, we have the ability to take this filter even further by adding a theme customizer control with an image upload button (see below).
 
-![New Customizer Control](blob:https%3A//drive.google.com/37d45d4b-28ad-498e-a011-968eaf9062a4)
+![New Customizer Control](blob:https://drive.google.com/37d45d4b-28ad-498e-a011-968eaf9062a4)
 
 Now we can simply upload our logo to replace the site title text (see below).
 
-![Navbar Brand Logo](blob:https%3A//drive.google.com/38b258b0-3aa7-4692-aca7-83cc4e6ea1e8)
+![Navbar Brand Logo](blob:http://drive.google.com/38b258b0-3aa7-4692-aca7-83cc4e6ea1e8)
 
 To add this option to your theme follow the steps below.
 
