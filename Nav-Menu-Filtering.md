@@ -1,4 +1,4 @@
-## Float Navbar to the right using Bootstrap's `navbar-right`class
+## Float Navbar to the right using Bootstrap's `navbar-right` class
 
 Here are two different approaches to achieving the same thing
 
