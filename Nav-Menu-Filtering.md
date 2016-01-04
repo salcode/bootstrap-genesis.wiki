@@ -1,16 +1,31 @@
+## Float Navbar to the right using Bootstrap's `navbar-right`class
+
+Here are two different approaches to achieving the same thing
+
+
+**Option 1: Using wordpress filters**
 ```php
 add_filter( 'wp_nav_menu_args', 'bsg_nav_menu_args_filter', 11 );
+
 function bsg_nav_menu_args_filter( $args ) {
-    $args['menu_class'] = 'nav navbar-nav navbar-right';
-    return $args;
+    // Change 'primary' to 'secondary' to apply to submenu 
+    if ( 'primary' === $args['theme_location'] ) {
+        $args['menu_class'] = 'nav navbar-nav navbar-right';
+        return $args;
+    }
 }
 ```
 
+
+**Option 2: Using genesis filters**
 ```php
-add_filter( 'genesis_do_subnav', 'ba_aria_nav', 10, 2 );
-add_filter( 'genesis_do_nav', 'ba_aria_nav', 10, 2 );
-function ba_aria_nav( $nav_output, $nav ) {
-	$nav_output = str_replace( 'container', 'container-fluid', $nav_output );
+// Apply to Main Navigation
+add_filter( 'genesis_do_nav', 'child_bsg_navbar_right', 10, 2 );
+// Apply to Submenu Navigation
+add_filter( 'genesis_do_subnav', 'child_bsg_navbar_right', 10, 2 );
+
+function child_bsg_navbar_right( $nav_output, $nav ) {
+	$nav_output = str_replace( 'nav navbar-nav', 'nav navbar-nav navbar-right', $nav_output );
 	return $nav_output;
 }
 ```
