@@ -3,7 +3,7 @@
 Here are two different approaches to achieving the **same** result. See example 2 on <a href="http://codepen.io/bootstrapped/details/KwYGwq/">this</a> codepen for a demo of `navbar-right`.
 
 
-**Option 1: Using wordpress filters**
+**Option 1: _Using wordpress filters_**
 ```php
 add_filter( 'wp_nav_menu_args', 'bsg_nav_menu_args_filter', 11 );
 
@@ -17,7 +17,7 @@ function bsg_nav_menu_args_filter( $args ) {
 ```
 
 
-**Option 2: Using genesis filters**
+**Option 2: _Using genesis filters_**
 ```php
 // Apply to Main Navigation
 add_filter( 'genesis_do_nav', 'child_bsg_navbar_right', 10, 2 );
