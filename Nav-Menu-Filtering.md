@@ -1,6 +1,6 @@
 ## Float Navbar to the right using Bootstrap's `navbar-right` class
 
-Here are two different approaches to achieving the same thing. See example 2 on <a href="http://codepen.io/bootstrapped/details/KwYGwq/">this</a> codepen for a demo of `navbar-right`.
+Here are two different approaches to achieving the **same** result. See example 2 on <a href="http://codepen.io/bootstrapped/details/KwYGwq/">this</a> codepen for a demo of `navbar-right`.
 
 
 **Option 1: Using wordpress filters**
