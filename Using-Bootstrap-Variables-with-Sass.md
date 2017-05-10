@@ -10,7 +10,7 @@ For a list of the Bootstrap variables available, see [css/sass/supporting/bootst
 
 For each of these, add the code to `variables-bootstrap-core-override.scss`
 
-### Change Your Test Color to Red
+### Change Your Text Color to Red
 
 ```
 $text-color: red;
